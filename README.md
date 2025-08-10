@@ -72,5 +72,5 @@ src/
 
 ## 作者
 
-Ten10sun
+kaiminato
 
